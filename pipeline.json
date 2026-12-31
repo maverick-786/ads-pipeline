@@ -1,0 +1,194 @@
+{
+  "name": "ads-pipeline",
+  "version": "1.0.0",
+  "description": "3-stage Digital Ads & Paid Social Performance AI skill pipeline built from Charlie Hills' Claude Skills Book plus vetted additions.",
+  "source_catalogue": "charlie-hills-skills-book-repos-v1.xlsx (Book 11: Ads)",
+  "audited_at": "2026-12-31",
+  "security_policy": {
+    "default_fetch_mode": "markdown_only",
+    "never_auto_execute_remote_scripts": true,
+    "tiers": {
+      "A": "Pure markdown skills (0 scripts in repo) \u2014 safe for direct SKILL.md fetch after static scan.",
+      "B": "Low-script / official org repos (<=25 scripts) \u2014 fetch SKILL.md only; audit scripts before running.",
+      "C": "Large multi-script ecosystems (>25 scripts) \u2014 fetch specific SKILL.md files only; run SkillSpector before installing full plugin."
+    }
+  },
+  "stages": [
+    {
+      "id": "01_ad_intel_angle_mining",
+      "order": 1,
+      "title": "Competitor Ad Library & Angle Mining",
+      "goal": "Deconstruct longest-running competitor ads, extract proven claims/angles, and decide paid vs organic channel mix.",
+      "exit_gate": [
+        "10+ winning competitor ads broken down (hook, offer, proof, CTA)",
+        "5+ testable ad angles & claim matrices drafted",
+        "Paid vs SEO channel budget allocation justified"
+      ],
+      "skills": [
+        {
+          "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+          "source": "outside_addition",
+          "stars": 13240,
+          "license": "MIT",
+          "tier": "A",
+          "role": "Paid Ads vs Organic SEO allocation strategy",
+          "skill_paths": [
+            "skills/seo-vs-ads/SKILL.md"
+          ]
+        },
+        {
+          "repo": "ScrapeCreators/social-media-research-skills",
+          "source": "outside_addition",
+          "stars": 10495,
+          "license": "MIT",
+          "tier": "B",
+          "role": "Meta/TikTok Ad Library teardowns",
+          "skill_paths": [
+            "skills/ad-library-teardown/SKILL.md"
+          ]
+        },
+        {
+          "repo": "mrpaidsocial/arcads-claude-code-mrpaidsocial",
+          "source": "workbook_addition",
+          "stars": 1728,
+          "license": "MIT",
+          "tier": "B",
+          "role": "Winning video ad analysis & cloning frameworks",
+          "skill_paths": [
+            "skills/arcads-external-api/prompting/analyze-video/SKILL.md",
+            "skills/arcads-external-api/prompting/clone-ad/SKILL.md"
+          ]
+        },
+        {
+          "repo": "gooseworks-ai/goose-skills",
+          "source": "workbook_addition",
+          "stars": 1435,
+          "license": "MIT",
+          "tier": "C",
+          "role": "Ad claims extraction & static ad angle mining",
+          "skill_paths": [
+            "skills/marketing/make-static-ads-claims-extract/SKILL.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02_static_ugc_ad_creative",
+      "order": 2,
+      "title": "Static, Meta & UGC 15s Video Ad Production",
+      "goal": "Produce multi-variant static ads, Facebook/Meta ad sets, and 15-second commerce UGC video ads with clean aspect reframing.",
+      "exit_gate": [
+        "3-5 creative variants per angle (static + 9:16/4:5 UGC video)",
+        "Primary text, headline & CTA variants written per ad set",
+        "Safe-zone and aspect-ratio reframing verified for Reels/Feed/Stories"
+      ],
+      "skills": [
+        {
+          "repo": "claude-office-skills/skills",
+          "source": "outside_addition",
+          "stars": 636,
+          "license": "MIT",
+          "tier": "B",
+          "role": "Direct-response ad copywriter & Facebook Ads setup",
+          "skill_paths": [
+            "ads-copywriter/SKILL.md",
+            "facebook-ads/SKILL.md"
+          ]
+        },
+        {
+          "repo": "nexu-io/opentv",
+          "source": "workbook_addition",
+          "stars": 2984,
+          "license": "Apache-2.0",
+          "tier": "B",
+          "role": "Commerce 15s UGC ads & aspect-ratio reframing",
+          "skill_paths": [
+            "skills/commerce-ugc-15s-ad/SKILL.md",
+            "skills/prompt-diagnose-aspect-reframe/SKILL.md"
+          ]
+        },
+        {
+          "repo": "mrpaidsocial/arcads-claude-code-mrpaidsocial",
+          "source": "workbook_addition",
+          "stars": 1728,
+          "license": "MIT",
+          "tier": "B",
+          "role": "Meta Ad Builder creative assembly",
+          "skill_paths": [
+            "shared/skills/meta-ad-builder/SKILL.md"
+          ]
+        },
+        {
+          "repo": "coreyhaines31/marketingskills",
+          "source": "saved",
+          "stars": 70392,
+          "license": "MIT",
+          "tier": "C",
+          "role": "High-converting ad creative & paid acquisition strategy",
+          "skill_paths": [
+            "skills/ad-creative/SKILL.md",
+            "skills/ads/SKILL.md"
+          ]
+        },
+        {
+          "repo": "gooseworks-ai/goose-skills",
+          "source": "workbook_addition",
+          "stars": 1435,
+          "license": "MIT",
+          "tier": "C",
+          "role": "Video ads & static ad copy production",
+          "skill_paths": [
+            "drafts/marketing/make-video-ads/SKILL.md",
+            "skills/marketing/make-static-ads-ad-copy/SKILL.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03_policy_spend_campaign_qa",
+      "order": 3,
+      "title": "Ad Policy Compliance, Spend Check & ROAS Audit",
+      "goal": "Pre-flight check ad copy against Meta/Google ad policies, monitor daily ad spend anomalies, and analyze campaign ROAS.",
+      "exit_gate": [
+        "Zero policy violations (prohibited claims, personal attributes, before/after)",
+        "UTM tracking & conversion pixel/CAPI verified",
+        "Weekly ROAS/CPA kill-or-scale rules applied"
+      ],
+      "skills": [
+        {
+          "repo": "gooseworks-ai/goose-skills",
+          "source": "workbook_addition",
+          "stars": 1435,
+          "license": "MIT",
+          "tier": "C",
+          "role": "Automated ad policy compliance checker",
+          "skill_paths": [
+            "skills/marketing/ad-policy-check/SKILL.md"
+          ]
+        },
+        {
+          "repo": "tinyfish-io/tinyfish-cookbook",
+          "source": "workbook_addition",
+          "stars": 2376,
+          "license": "MIT",
+          "tier": "C",
+          "role": "Automated ad spend monitoring & pacing checks",
+          "skill_paths": [
+            "12_Days_Of_Agents/ad-spend-check/SKILL.md"
+          ]
+        },
+        {
+          "repo": "github/awesome-copilot",
+          "source": "workbook_addition",
+          "stars": 42594,
+          "license": "MIT",
+          "tier": "C",
+          "role": "Ad campaign performance analyzer",
+          "skill_paths": [
+            "skills/ad-campaign-analyzer/SKILL.md"
+          ]
+        }
+      ]
+    }
+  ]
+}
