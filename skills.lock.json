@@ -1,0 +1,92 @@
+{
+  "pipeline": "ads-pipeline",
+  "locked_at": "2026-12-31",
+  "file_count": 17,
+  "files": [
+    {
+      "path": "01_ad_intel_angle_mining/Ryze-AI-Adgent__open-seo-mcp-claude-skills/skills/seo-vs-ads/SKILL.md",
+      "sha256": "12dfe7c9881b8a8b3ad342de90ce814624b9de87fbceb0bd0c5494b9d57e3d3f",
+      "bytes": 3111
+    },
+    {
+      "path": "01_ad_intel_angle_mining/ScrapeCreators__social-media-research-skills/skills/ad-library-teardown/SKILL.md",
+      "sha256": "93b67284b21ad9b5a1310a7d03c5c89dc79995165a277a3769698223232d5b0f",
+      "bytes": 3786
+    },
+    {
+      "path": "01_ad_intel_angle_mining/gooseworks-ai__goose-skills/skills/marketing/make-static-ads-claims-extract/SKILL.md",
+      "sha256": "a45352ccb54bb87f7b7859b0df9b911c05d7f776b92610e8e41c71a4d7f55f56",
+      "bytes": 3014
+    },
+    {
+      "path": "01_ad_intel_angle_mining/mrpaidsocial__arcads-claude-code-mrpaidsocial/skills/arcads-external-api/prompting/analyze-video/SKILL.md",
+      "sha256": "2a8ac2317746a0decf959a8149619b91f680b378c1f7c7889f70b8c05a081bc5",
+      "bytes": 17191
+    },
+    {
+      "path": "01_ad_intel_angle_mining/mrpaidsocial__arcads-claude-code-mrpaidsocial/skills/arcads-external-api/prompting/clone-ad/SKILL.md",
+      "sha256": "5fc53dc8b3a24bea9049a7a931e24e0dd7068aecdbe0379286e83a5a5f680a31",
+      "bytes": 21850
+    },
+    {
+      "path": "02_static_ugc_ad_creative/claude-office-skills__skills/ads-copywriter/SKILL.md",
+      "sha256": "b34021084f03c75ead4285b72920c2a43870edf1c2e94c654971de1b138416d0",
+      "bytes": 8536
+    },
+    {
+      "path": "02_static_ugc_ad_creative/claude-office-skills__skills/facebook-ads/SKILL.md",
+      "sha256": "8b421c7e0be5d1e08ae92ab6aed111692193f9fda4e2954d65dcefaceb457d06",
+      "bytes": 10458
+    },
+    {
+      "path": "02_static_ugc_ad_creative/coreyhaines31__marketingskills/skills/ad-creative/SKILL.md",
+      "sha256": "2225a25c17ed564b1563e22f491d90e6d211e2bca7699bfb710918e3dbf48d14",
+      "bytes": 27691
+    },
+    {
+      "path": "02_static_ugc_ad_creative/coreyhaines31__marketingskills/skills/ads/SKILL.md",
+      "sha256": "508776db317fa6f79ddb4aff5d877bd5768afe1d6ea9a7d5f410b89f15ab5056",
+      "bytes": 31833
+    },
+    {
+      "path": "02_static_ugc_ad_creative/gooseworks-ai__goose-skills/drafts/marketing/make-video-ads/SKILL.md",
+      "sha256": "4d5e2bc7fa23c938ad1a8c08702ef511b4b8b431b2483904f3d3de0ae1d86dfd",
+      "bytes": 17350
+    },
+    {
+      "path": "02_static_ugc_ad_creative/gooseworks-ai__goose-skills/skills/marketing/make-static-ads-ad-copy/SKILL.md",
+      "sha256": "c13d86f6a548f73754d3ae12cf75e9aabbadea092bc75f5ab51fbfcedc2f0805",
+      "bytes": 3078
+    },
+    {
+      "path": "02_static_ugc_ad_creative/mrpaidsocial__arcads-claude-code-mrpaidsocial/shared/skills/meta-ad-builder/SKILL.md",
+      "sha256": "1859d2e973732272420478e2d42679a6327f3754b10250d0d01381193a1882af",
+      "bytes": 6728
+    },
+    {
+      "path": "02_static_ugc_ad_creative/nexu-io__opentv/skills/commerce-ugc-15s-ad/SKILL.md",
+      "sha256": "11975eecee6b96c5e2f57f6a7b568e4b716d7554e129fd764cdad1d57f08682e",
+      "bytes": 2397
+    },
+    {
+      "path": "02_static_ugc_ad_creative/nexu-io__opentv/skills/prompt-diagnose-aspect-reframe/SKILL.md",
+      "sha256": "64716467b287d4e1813c0a8cd720fe3a16d90a048169a240cfa28d3030d9c3ef",
+      "bytes": 2294
+    },
+    {
+      "path": "03_policy_spend_campaign_qa/github__awesome-copilot/skills/ad-campaign-analyzer/SKILL.md",
+      "sha256": "18e64d4c41c70e762c802b5a5453fab41372432ccfcbcd1f06a29c75913031a4",
+      "bytes": 13907
+    },
+    {
+      "path": "03_policy_spend_campaign_qa/gooseworks-ai__goose-skills/skills/marketing/ad-policy-check/SKILL.md",
+      "sha256": "7fec1577ab40a05dca4a4cb14aebbd817eaa9e2d2fbf811e96fba36f935e2911",
+      "bytes": 7058
+    },
+    {
+      "path": "03_policy_spend_campaign_qa/tinyfish-io__tinyfish-cookbook/12_Days_Of_Agents/ad-spend-check/SKILL.md",
+      "sha256": "100aa27461e302fde2467f1775a1ff4349cc39164036d8fb5784f8c058602391",
+      "bytes": 8834
+    }
+  ]
+}
